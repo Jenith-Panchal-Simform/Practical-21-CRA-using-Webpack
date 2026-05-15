@@ -3,7 +3,8 @@ import type { JSX } from "react";
 function App(): JSX.Element {
     return (
         <>
-            <h1>This is Boiler Plate</h1>
+            <h1>Practical 21 CRA boilerplate using Webpack</h1>
+            <p>This is boiler plate code by Jenith Panchal</p>
         </>
     );
 }
