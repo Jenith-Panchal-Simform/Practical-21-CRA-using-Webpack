@@ -1,10 +1,11 @@
 import React from "react";
-import ReactDOM from "react-dom"
-function App() {
+import type { JSX } from "react";
+function App(): JSX.Element {
     return (
         <>
             <h1>This is Boiler Plate</h1>
         </>
     );
 }
+
 export default App;
