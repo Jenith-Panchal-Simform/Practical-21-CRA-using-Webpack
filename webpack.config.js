@@ -1,5 +1,6 @@
 const path = require("path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
+const { runtime } = require("webpack");
 module.exports = {
     mode: "development",
     entry: "./src/index.tsx",
@@ -25,8 +26,13 @@ module.exports = {
                     options: {
                         presets: [
                             "@babel/preset-env",
-                            "@babel/preset-react",
                             "@babel/preset-typescript",
+                            [
+                                "@babel/preset-react",
+                                {
+                                    runtime: "automatic",
+                                },
+                            ],
                         ],
                     },
                 },
